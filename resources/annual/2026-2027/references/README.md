@@ -17,6 +17,12 @@
 
 1. Wilkinson, M. D. *et al.* [The FAIR Guiding Principles for scientific data management and stewardship](https://doi.org/10.1038/sdata.2016.18). *Scientific Data* **3**, 160018 (2016).
    - 用途：支撑化学数据的可发现、可访问、可互操作和可复用要求，以及实验元数据的组织方式。
+2. Suzuki, M. *et al.* [Raw-to-repository characterization data conversion for repeatable, replicable, and reproducible measurements](https://doi.org/10.1116/1.5128408). *Journal of Vacuum Science & Technology A* **38**, 023204 (2020).
+   - 用途：支撑数据对象的结构化、元数据组织与从原始测量到仓储的转化流程。
+3. Boariu, F. L.; Rössle, M.; von Reppert, A.; Bargheer, M. [Declarative Parameter Management for Automated Beamline Data Analysis: The Spice Concept](https://arxiv.org/abs/2611.37987). arXiv:2611.37987 (2026，预印本).
+   - 用途：支撑原始探测器数据到物理表示的加工过程、参数声明式管理与处理溯源。
+4. Berket, K.; Huck, P.; Mathis, T. *et al.* [From Raw to Curated Data: A Lakehouse Approach for Scientific Workflows](https://escholarship.org/uc/item/7049c4mp). LBNL Technical Report LBNL-2001748 (2026，技术报告).
+   - 用途：支撑 raw→cleaned→curated 的数据分层、批量访问与数据生命周期管理。
 
 <a id="ch03"></a>
 ## 第3章 化学计量学：从测量信号到化学信息
